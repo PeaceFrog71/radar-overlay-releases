@@ -4,7 +4,7 @@ A **transparent, always-on-top** [Ore Radar Signatures](https://surveyor.peacefr
 
 ## Download
 
-**[Latest installer →](https://github.com/PeaceFrog71/radar-overlay-releases/releases/latest)**
+**[⬇ Download the installer (direct)](https://github.com/PeaceFrog71/radar-overlay-releases/releases/latest/download/PFG-Radar-Overlay-Setup.exe)** · [release notes](https://github.com/PeaceFrog71/radar-overlay-releases/releases/latest)
 
 Run the installer (one click, no wizard). Windows SmartScreen will warn about an unrecognized app the first time — that's expected for a small unsigned tool: click **More info → Run anyway**.
 
